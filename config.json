@@ -3048,6 +3048,21 @@
       "id": "com_hadrian_toofar",
       "publish_time": "2026-11-29T16:05:24.583Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "IDUTSHANE",
+        "en": "IDUTSHANE"
+      },
+      "author": {
+        "zh": "Mehigh",
+        "en": "Mehigh"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "com_hadrian_idutshane",
+      "publish_time": "2026-11-29T16:09:28.295Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.6",
