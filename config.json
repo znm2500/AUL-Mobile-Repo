@@ -3003,6 +3003,21 @@
       "id": "com_ULBR_MobileByMuBai",
       "publish_time": "2026-11-29T15:45:17.934Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "次时代传说衫斯战",
+        "en": "NEXTERATALE Sans Fight"
+      },
+      "author": {
+        "zh": "ssc",
+        "en": "ssc"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "com_hadrian_nexteratale",
+      "publish_time": "2026-11-29T15:54:59.222Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.6",
