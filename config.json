@@ -3033,6 +3033,21 @@
       "id": "com_hadrian_spsalsalesson",
       "publish_time": "2026-11-29T15:59:41.583Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "帕派瑞斯已经走得太远了",
+        "en": "Papyrus Has Gone Too Far"
+      },
+      "author": {
+        "zh": "AleAtorio3",
+        "en": "AleAtorio3"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "com_hadrian_toofar",
+      "publish_time": "2026-11-29T16:05:24.583Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.6",
