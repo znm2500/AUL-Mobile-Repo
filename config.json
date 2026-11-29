@@ -3018,6 +3018,21 @@
       "id": "com_hadrian_nexteratale",
       "publish_time": "2026-11-29T15:54:59.222Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "衫斯和派帕瑞斯的萨尔萨舞课",
+        "en": "Sans&Papyrus-Salsa Lesson"
+      },
+      "author": {
+        "zh": "Mehigh",
+        "en": "Mehigh"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "com_hadrian_spsalsalesson",
+      "publish_time": "2026-11-29T15:59:41.583Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.6",
