@@ -1727,7 +1727,7 @@
       "version": "0.0.1",
       "id": "Gms2023_SpDustTaleNecroptosisV2_GameByKokaKolaMobileByHadrian767",
       "publish_time": "2026-07-04T15:23:35.233Z",
-      "hot_score": 37
+      "hot_score": 38
     },
     {
       "name": {
@@ -2657,7 +2657,7 @@
       "version": "0.0.1",
       "id": "plus_H516577F1",
       "publish_time": "2026-06-26T04:15:42.395Z",
-      "hot_score": 93
+      "hot_score": 94
     },
     {
       "name": {
@@ -2702,7 +2702,7 @@
       "version": "0.0.1",
       "id": "com_vhs_MobileByznm",
       "publish_time": "2026-07-09T15:14:42.022Z",
-      "hot_score": 69
+      "hot_score": 70
     },
     {
       "name": {
@@ -3111,17 +3111,32 @@
     },
     {
       "name": {
-        "zh": "斯布林·尘埃传说衫斯战",
-        "en": "SP!DUSTTRALE Sans Fight"
+        "en": "SP!DUSTTRALE Sans Fight",
+        "zh": "斯布林·尘埃传说衫斯战"
       },
       "author": {
-        "zh": "鲁比亚团队",
-        "en": "Team Rubiar"
+        "en": "Team Rubiar",
+        "zh": "鲁比亚团队"
       },
       "engine": "Scratch",
       "version": "0.0.1",
       "id": "SDF_SPDT_TeamRubiar",
       "publish_time": "2026-12-21T15:41:45.410Z",
+      "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "狂妄之人：金盏花",
+        "en": "Megalovania:Marigolds"
+      },
+      "author": {
+        "zh": "CK",
+        "en": "CK"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "marigoldsck_Mobilebyznm",
+      "publish_time": "2026-12-21T17:53:47.490Z",
       "hot_score": 0
     }
   ],
