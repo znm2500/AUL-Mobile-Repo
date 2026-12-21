@@ -3093,6 +3093,21 @@
       "id": "CTF_DisttrustTheCoolerEdition2_GameBySegaSonic101MobileByHadrian767",
       "publish_time": "2026-12-21T14:36:38.020Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "斯布林·尘埃传说：宗教妄想",
+        "en": "SP!DUSTTALE Religious Psychosis"
+      },
+      "author": {
+        "zh": "craKed_Wolf",
+        "en": "craKed_Wolf"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "CTF_SPDusttaleReligiousPsychosis_GameByCrakedWolfMobileByHadrian767",
+      "publish_time": "2026-12-21T14:54:30.092Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.6",
