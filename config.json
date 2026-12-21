@@ -1817,7 +1817,7 @@
       "version": "0.0.1",
       "id": "com_swapfelldesolationa_MobileByznm",
       "publish_time": "2026-09-11T19:44:19.028Z",
-      "hot_score": 8
+      "hot_score": 9
     },
     {
       "name": {
@@ -3066,17 +3066,32 @@
     },
     {
       "name": {
-        "zh": "传说之下：最后的呼吸重置版",
-        "en": "UNDERTALE:Last Breath Renewed"
+        "en": "UNDERTALE:Last Breath Renewed",
+        "zh": "传说之下：最后的呼吸重置版"
       },
       "author": {
-        "zh": "craKed_Wolf",
-        "en": "craKed_Wolf"
+        "en": "craKed_Wolf",
+        "zh": "craKed_Wolf"
       },
       "engine": "ClickTeam",
       "version": "0.0.1",
       "id": "CTF_ULBRenewed_GameByCrakedWolfMobileByHadrian767",
       "publish_time": "2026-12-21T14:26:30.955Z",
+      "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "信任全无2酷炫版",
+        "en": "DISTRUST 2 The Cooler Edition"
+      },
+      "author": {
+        "zh": "SegaSonic101",
+        "en": "SegaSonic101"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "CTF_DisttrustTheCoolerEdition2_GameBySegaSonic101MobileByHadrian767",
+      "publish_time": "2026-12-21T14:36:38.020Z",
       "hot_score": 0
     }
   ],
