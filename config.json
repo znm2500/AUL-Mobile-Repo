@@ -17,7 +17,7 @@
       "version": "0.0.1",
       "id": "alphasanssurvivalbattleii_by_alphaplayer_mobile_by_aj",
       "publish_time": "2026-06-28T09:22:41.092Z",
-      "hot_score": 117
+      "hot_score": 119
     },
     {
       "name": {
@@ -32,7 +32,7 @@
       "version": "0.0.1",
       "id": "Source_InkSans190_MobileByMuBai",
       "publish_time": "2026-08-23T08:03:42.296Z",
-      "hot_score": 56
+      "hot_score": 57
     },
     {
       "name": {
@@ -62,7 +62,7 @@
       "version": "0.0.1",
       "id": "com_mr_aoharuduo",
       "publish_time": "2026-08-25T10:15:19.461Z",
-      "hot_score": 28
+      "hot_score": 29
     },
     {
       "name": {
@@ -557,7 +557,7 @@
       "version": "0.0.1",
       "id": "com_mobileports_udburo",
       "publish_time": "2026-06-28T00:50:02.611Z",
-      "hot_score": 18
+      "hot_score": 19
     },
     {
       "name": {
@@ -3081,12 +3081,12 @@
     },
     {
       "name": {
-        "zh": "信任全无2酷炫版",
-        "en": "DISTRUST 2 The Cooler Edition"
+        "en": "DISTRUST 2 The Cooler Edition",
+        "zh": "信任全无2酷炫版"
       },
       "author": {
-        "zh": "SegaSonic101",
-        "en": "SegaSonic101"
+        "en": "SegaSonic101",
+        "zh": "SegaSonic101"
       },
       "engine": "ClickTeam",
       "version": "0.0.1",
@@ -3096,17 +3096,32 @@
     },
     {
       "name": {
-        "zh": "斯布林·尘埃传说：宗教妄想",
-        "en": "SP!DUSTTALE Religious Psychosis"
+        "en": "SP!DUSTTALE Religious Psychosis",
+        "zh": "斯布林·尘埃传说：宗教妄想"
       },
       "author": {
-        "zh": "craKed_Wolf",
-        "en": "craKed_Wolf"
+        "en": "craKed_Wolf",
+        "zh": "craKed_Wolf"
       },
       "engine": "ClickTeam",
       "version": "0.0.1",
       "id": "CTF_SPDusttaleReligiousPsychosis_GameByCrakedWolfMobileByHadrian767",
       "publish_time": "2026-12-21T14:54:30.092Z",
+      "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "斯布林·尘埃传说衫斯战",
+        "en": "SP!DUSTTRALE Sans Fight"
+      },
+      "author": {
+        "zh": "鲁比亚团队",
+        "en": "Team Rubiar"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "SDF_SPDT_TeamRubiar",
+      "publish_time": "2026-12-21T15:41:45.410Z",
       "hot_score": 0
     }
   ],
