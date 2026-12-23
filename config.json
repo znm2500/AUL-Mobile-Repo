@@ -3213,6 +3213,21 @@
       "id": "CTF_StoryswapCharaFight_GameByRetroTheLazyVirusMobileByHadrian767",
       "publish_time": "2026-12-23T18:23:43.600Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "八重终结倍增五阶段",
+        "en": "Ending!Ending Time Octet Phase5"
+      },
+      "author": {
+        "zh": "alpha-player",
+        "en": "alpha-player"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "EndingEndingTimeOctet5_Mobilebyznm",
+      "publish_time": "2026-12-23T18:33:55.954Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.7",
