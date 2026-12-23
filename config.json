@@ -1,7 +1,7 @@
 {
   "announcement": {
-    "en": "Join our QQ Group: 1085278242",
-    "zh": "欢迎加入QQ群：1085278242\n"
+    "en": "Version 0.2.7 is now available with list view and cover prefetching. Download it from the releases page!",
+    "zh": "新版本 0.2.7 已发布，新增列表视图与封面预加载，欢迎前往更新页下载体验！"
   },
   "games": [
     {
@@ -3155,9 +3155,9 @@
       "hot_score": 0
     }
   ],
-  "newest_version": "0.2.6",
+  "newest_version": "0.2.7",
   "update_log": {
-    "en": "1.Support background downloading\n2.Fix incomplete name display",
-    "zh": "1.支持后台下载\n2.修复名称显示不完全\n3.修复导入游戏封面显示问题"
+    "en": "1.Added list view with grid/list toggle\n2.Added cover image prefetching for smoother browsing\n3.Added one-tap clear in the search bar\n4.Added back-to-top button\n5.Optimized pagination and loading speed",
+    "zh": "1.新增列表视图，支持网格/列表切换\n2.新增封面预加载，浏览更流畅\n3.搜索框支持一键清除\n4.新增回到顶部按钮\n5.优化分页加载速度"
   }
 }
