@@ -3183,6 +3183,21 @@
       "id": "alphaidut_Mobilebyznm",
       "publish_time": "2026-12-23T18:10:03.554Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "终末始元衫斯战",
+        "en": "TERMARCHTALE Sans Fight"
+      },
+      "author": {
+        "zh": "alpha-player",
+        "en": "alpha-player"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "TermArchtale_Mobilebyznm",
+      "publish_time": "2026-12-23T18:16:10.455Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.7",
