@@ -3198,6 +3198,21 @@
       "id": "TermArchtale_Mobilebyznm",
       "publish_time": "2026-12-23T18:16:10.455Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "故事反转查拉战",
+        "en": "STORYSWAP Chara Fight"
+      },
+      "author": {
+        "zh": "RetroTheLazyVirus",
+        "en": "RetroTheLazyVirus"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "CTF_StoryswapCharaFight_GameByRetroTheLazyVirusMobileByHadrian767",
+      "publish_time": "2026-12-23T18:23:43.600Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.7",
