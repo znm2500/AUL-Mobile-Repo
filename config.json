@@ -3168,6 +3168,21 @@
       "id": "ChaosEndAsrielFight_walar_walar",
       "publish_time": "2026-12-23T17:20:02.957Z",
       "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "IDUTSHANE",
+        "en": "IDUTSHANE"
+      },
+      "author": {
+        "zh": "alpha-player",
+        "en": "alpha-player"
+      },
+      "engine": "Scratch",
+      "version": "0.0.1",
+      "id": "alphaidut_Mobilebyznm",
+      "publish_time": "2026-12-23T18:10:03.554Z",
+      "hot_score": 0
     }
   ],
   "newest_version": "0.2.7",
