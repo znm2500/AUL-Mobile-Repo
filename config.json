@@ -302,7 +302,7 @@
       "version": "0.0.1",
       "id": "SDF_Cttif_Twentyseven",
       "publish_time": "2026-08-27T15:46:58.669Z",
-      "hot_score": 32
+      "hot_score": 33
     },
     {
       "name": {
@@ -602,7 +602,7 @@
       "version": "0.0.1",
       "id": "com_dtsk_MobileByznm",
       "publish_time": "2026-09-09T09:39:38.541Z",
-      "hot_score": 18
+      "hot_score": 20
     },
     {
       "name": {
@@ -932,7 +932,7 @@
       "version": "0.0.1",
       "id": "com_COAV022_MobileByMuBai",
       "publish_time": "2026-08-25T08:40:14.438Z",
-      "hot_score": 115
+      "hot_score": 116
     },
     {
       "name": {
@@ -1532,7 +1532,7 @@
       "version": "0.0.1",
       "id": "com_ordinarytale_byznm",
       "publish_time": "2026-08-21T03:22:22.048Z",
-      "hot_score": 5
+      "hot_score": 6
     },
     {
       "name": {
@@ -1967,7 +1967,7 @@
       "version": "0.0.1",
       "id": "plus_H52022051",
       "publish_time": "2026-06-15T02:55:53.087Z",
-      "hot_score": 99
+      "hot_score": 100
     },
     {
       "name": {
@@ -2177,7 +2177,7 @@
       "version": "0.0.1",
       "id": "com_utremake_MobileByznm",
       "publish_time": "2026-09-09T11:28:07.906Z",
-      "hot_score": 24
+      "hot_score": 26
     },
     {
       "name": {
@@ -2657,7 +2657,7 @@
       "version": "0.0.1",
       "id": "plus_H516577F1",
       "publish_time": "2026-06-26T04:15:42.395Z",
-      "hot_score": 96
+      "hot_score": 97
     },
     {
       "name": {
@@ -2972,7 +2972,7 @@
       "version": "0.0.1",
       "id": "com_Nyctalopia_MobileByznm",
       "publish_time": "2026-10-27T13:00:52.241Z",
-      "hot_score": 55
+      "hot_score": 56
     },
     {
       "name": {
@@ -3002,7 +3002,7 @@
       "version": "0.0.1",
       "id": "com_ULBR_MobileByMuBai",
       "publish_time": "2026-11-29T15:45:17.934Z",
-      "hot_score": 86
+      "hot_score": 87
     },
     {
       "name": {
@@ -3077,7 +3077,7 @@
       "version": "0.0.1",
       "id": "CTF_ULBRenewed_GameByCrakedWolfMobileByHadrian767",
       "publish_time": "2026-12-21T14:26:30.955Z",
-      "hot_score": 4
+      "hot_score": 5
     },
     {
       "name": {
@@ -3137,7 +3137,7 @@
       "version": "0.0.1",
       "id": "marigoldsck_Mobilebyznm",
       "publish_time": "2026-12-21T17:53:47.490Z",
-      "hot_score": 4
+      "hot_score": 5
     },
     {
       "name": {
@@ -3152,31 +3152,31 @@
       "version": "0.0.1",
       "id": "com_UTSANS_Mobile",
       "publish_time": "2026-12-23T07:02:20.474Z",
-      "hot_score": 0
+      "hot_score": 2
     },
     {
       "name": {
-        "zh": "混沌终章",
-        "en": "Chaos'End"
+        "en": "Chaos'End",
+        "zh": "混沌终章"
       },
       "author": {
-        "zh": "硫酸 & Walar",
-        "en": "Sulfacid & Walar"
+        "en": "Sulfacid & Walar",
+        "zh": "硫酸 & Walar"
       },
       "engine": "GameMaker",
       "version": "0.0.1",
       "id": "ChaosEndAsrielFight_walar_walar",
       "publish_time": "2026-12-23T17:20:02.957Z",
-      "hot_score": 0
+      "hot_score": 1
     },
     {
       "name": {
-        "zh": "IDUTSHANE",
-        "en": "IDUTSHANE"
+        "en": "IDUTSHANE",
+        "zh": "IDUTSHANE"
       },
       "author": {
-        "zh": "alpha-player",
-        "en": "alpha-player"
+        "en": "alpha-player",
+        "zh": "alpha-player"
       },
       "engine": "Scratch",
       "version": "0.0.1",
@@ -3186,12 +3186,12 @@
     },
     {
       "name": {
-        "zh": "终末始元衫斯战",
-        "en": "TERMARCHTALE Sans Fight"
+        "en": "TERMARCHTALE Sans Fight",
+        "zh": "终末始元衫斯战"
       },
       "author": {
-        "zh": "alpha-player",
-        "en": "alpha-player"
+        "en": "alpha-player",
+        "zh": "alpha-player"
       },
       "engine": "Scratch",
       "version": "0.0.1",
@@ -3201,12 +3201,12 @@
     },
     {
       "name": {
-        "zh": "故事反转查拉战",
-        "en": "STORYSWAP Chara Fight"
+        "en": "STORYSWAP Chara Fight",
+        "zh": "故事反转查拉战"
       },
       "author": {
-        "zh": "RetroTheLazyVirus",
-        "en": "RetroTheLazyVirus"
+        "en": "RetroTheLazyVirus",
+        "zh": "RetroTheLazyVirus"
       },
       "engine": "ClickTeam",
       "version": "0.0.1",
@@ -3216,17 +3216,32 @@
     },
     {
       "name": {
-        "zh": "八重终结倍增五阶段",
-        "en": "Ending!Ending Time Octet Phase5"
+        "en": "Ending!Ending Time Octet Phase5",
+        "zh": "八重终结倍增五阶段"
       },
       "author": {
-        "zh": "alpha-player",
-        "en": "alpha-player"
+        "en": "alpha-player",
+        "zh": "alpha-player"
       },
       "engine": "Scratch",
       "version": "0.0.1",
       "id": "EndingEndingTimeOctet5_Mobilebyznm",
       "publish_time": "2026-12-23T18:33:55.954Z",
+      "hot_score": 3
+    },
+    {
+      "name": {
+        "zh": "尘埃的信任X行动一",
+        "en": "DUSTTRUST X Act1"
+      },
+      "author": {
+        "zh": "Ari",
+        "en": "Ari"
+      },
+      "engine": "ClickTeam",
+      "version": "0.0.1",
+      "id": "CTF_DusttrustX_GameByDelphineArielMobileByHadrian767",
+      "publish_time": "2026-12-25T10:31:22.481Z",
       "hot_score": 0
     }
   ],
