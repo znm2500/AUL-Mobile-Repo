@@ -302,7 +302,7 @@
       "version": "0.0.1",
       "id": "SDF_Cttif_Twentyseven",
       "publish_time": "2026-08-27T15:46:58.669Z",
-      "hot_score": 35
+      "hot_score": 36
     },
     {
       "name": {
@@ -827,7 +827,7 @@
       "version": "0.0.1",
       "id": "com_finality_MobileByznm",
       "publish_time": "2026-07-20T15:51:15.060Z",
-      "hot_score": 66
+      "hot_score": 67
     },
     {
       "name": {
@@ -2327,7 +2327,7 @@
       "version": "0.0.1",
       "id": "com_example_myapp",
       "publish_time": "2026-08-16T08:51:28.598Z",
-      "hot_score": 12
+      "hot_score": 14
     },
     {
       "name": {
@@ -2792,7 +2792,7 @@
       "version": "0.0.1",
       "id": "Scratch_underworldSansFight_GameByBossHimMobileByHadrian767",
       "publish_time": "2026-07-12T10:04:13.426Z",
-      "hot_score": 8
+      "hot_score": 9
     },
     {
       "name": {
@@ -3246,17 +3246,32 @@
     },
     {
       "name": {
-        "zh": "IDUTSHANE",
-        "en": "IDUTSHANE"
+        "en": "IDUTSHANE",
+        "zh": "IDUTSHANE"
       },
       "author": {
-        "zh": "Springy",
-        "en": "Springy"
+        "en": "Springy",
+        "zh": "Springy"
       },
       "engine": "Scratch",
       "version": "0.0.1",
       "id": "idutshane_Mobilebyznm",
       "publish_time": "2026-12-27T08:38:48.979Z",
+      "hot_score": 0
+    },
+    {
+      "name": {
+        "zh": "Special Mysterious",
+        "en": "Special Mysterious"
+      },
+      "author": {
+        "zh": "Walar",
+        "en": "Walar"
+      },
+      "engine": "GameMaker",
+      "version": "0.0.1",
+      "id": "local_spmy_offline",
+      "publish_time": "2026-12-27T11:19:48.401Z",
       "hot_score": 0
     }
   ],
